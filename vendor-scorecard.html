@@ -77,16 +77,16 @@
     --accent-soft: rgba(13, 148, 136, 0.08);
     --accent-softer: rgba(13, 148, 136, 0.04);
     --accent-border: rgba(13, 148, 136, 0.35);
-    --green: #059669;
+    --green: #047857;
     --green-soft: rgba(5, 150, 105, 0.10);
     --green-border: rgba(5, 150, 105, 0.32);
-    --yellow: #ca8a04;
+    --yellow: #a16207;
     --yellow-soft: rgba(202, 138, 4, 0.10);
     --yellow-border: rgba(202, 138, 4, 0.32);
     --orange: #ea580c;
     --orange-soft: rgba(234, 88, 12, 0.10);
     --orange-border: rgba(234, 88, 12, 0.32);
-    --red: #dc2626;
+    --red: #b91c1c;
     --red-soft: rgba(220, 38, 38, 0.10);
     --red-border: rgba(220, 38, 38, 0.32);
     --blue: #2563eb;
@@ -337,7 +337,7 @@
   }
   .vendors-table th {
     color: var(--text-muted);
-    font-size: 0.68rem;
+    font-size: 0.72rem;
     text-transform: uppercase;
     letter-spacing: 0.08em;
     font-weight: 700;
@@ -357,7 +357,7 @@
   .vendors-table th .sub-unit {
     color: var(--text-faint);
     font-weight: 500;
-    font-size: 0.62rem;
+    font-size: 0.69rem;
     display: block;
     letter-spacing: 0.04em;
     margin-top: 0.1rem;
@@ -447,7 +447,7 @@
   }
   .ranking-table th {
     color: var(--text-muted);
-    font-size: 0.66rem;
+    font-size: 0.7rem;
     text-transform: uppercase;
     letter-spacing: 0.09em;
     font-weight: 700;
@@ -541,6 +541,8 @@
     color: var(--red);
     border-color: var(--red-border);
   }
+  :root[data-theme="light"] .tier-A { color: #065f46; }
+  :root[data-theme="light"] .tier-B { color: #854d0e; }
   .score-A { color: var(--green); }
   .score-B { color: var(--yellow); }
   .score-C { color: var(--red); }
@@ -737,6 +739,7 @@
     align-items: center;
     gap: 0.45rem;
   }
+  :root[data-theme="light"] .money-band .money-label { color: var(--accent-hover); }
   .money-band .money-label::before {
     content: "";
     width: 6px;
@@ -1693,7 +1696,7 @@ function renderActions() {
             <span class="dot"></span>
             <span>${fmt(v.volume, 0)} units / mo</span>
             <span class="dot"></span>
-            <span class="tier-pill tier-${tier}" style="font-size: 0.62rem; padding: 0.15rem 0.5rem;">Tier ${tier}</span>
+            <span class="tier-pill tier-${tier}" style="font-size: 0.69rem; padding: 0.15rem 0.5rem;">Tier ${tier}</span>
           </div>
         </div>
         <div class="action-text">${action}</div>
