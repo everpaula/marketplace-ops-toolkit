@@ -92,6 +92,7 @@
     --rule: #35322a;
     --rule-soft: #292620;
     --accent: #f97316;
+    --accent-ink: #16150f;
   }
   * { box-sizing: border-box; }
   html { font-size: 16px; }
@@ -155,11 +156,12 @@
     font-size: 12px; letter-spacing: 0.06em; text-transform: uppercase;
     color: var(--ink-2);
   }
-  nav.top .links a:hover { color: var(--ink); }
+  nav.top .links a:not(.gh):hover { color: var(--ink); }
   nav.top .gh {
     background: var(--ink); color: var(--paper);
     padding: 7px 14px; border-radius: 3px; letter-spacing: 0.08em;
   }
+  nav.top .gh:hover { background: var(--accent); color: var(--accent-ink); }
 
   /* Hero */
   .hero {
@@ -289,7 +291,7 @@
     color: var(--accent); font-weight: 700;
   }
   .badge {
-    font-family: var(--code-font); font-size: 10px;
+    font-family: var(--code-font); font-size: 11px;
     letter-spacing: 0.1em; text-transform: uppercase;
     padding: 3px 7px; border-radius: 2px;
   }
@@ -361,6 +363,7 @@
     font-size: 15px; line-height: 1.55;
     color: #c9c4b8; max-width: 54ch;
   }
+  :root[data-theme="dark"] footer.hero-foot .bio { color: #413d36; }
   footer.hero-foot .actions {
     display: flex; flex-direction: column; gap: 10px;
     justify-content: center;
